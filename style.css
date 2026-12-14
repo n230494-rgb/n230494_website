@@ -9,7 +9,7 @@
 body {
     font-family: Arial, sans-serif;
     background: rgb(133, 190, 201);
-    box-shadow: 0px 2px rgb(126, 126, 215);
+    box-shadow: 0 2px 10px #288dc7;
     color: #302344;
 }
 
@@ -21,7 +21,7 @@ header {
     align-items: center;
     padding: 12px 5%;
     background: light-blue;
-    box-shadow: 0 2px 10px #ddd;
+    box-shadow: 0 2px 10px #288dc7;
 }
 
 .logo {
@@ -86,7 +86,7 @@ nav button {
     gap: 35px;
     background: linear-gradient(120deg, #eee4ff, #c9f6f1);
     margin-bottom: 3px;
-    box-shadow: 0px 2px rgb(126, 126, 215);
+    box-shadow: 0 2px 10px #288dc7;
 }
 
 .home-text {
@@ -149,7 +149,7 @@ nav button {
     background: linear-gradient(120deg, #eee4ff, #c9f6f1);
     text-align: center;
     padding: 45px 5%;
-    box-shadow: 0px 2px rgb(126, 126, 215);
+    box-shadow: 0 2px 10px #288dc7;
     margin-bottom: 3px;
 }
 
@@ -298,7 +298,7 @@ progress {
     padding: 50px 15%;
     background: linear-gradient(120deg, #eee4ff, #c9f6f1);
     margin-bottom: 3px;
-    box-shadow: 0px 2px rgb(126, 126, 215);
+    box-shadow: 0 2px 10px #288dc7;
 }
 
 .about h1 {
@@ -321,7 +321,7 @@ progress {
     padding: 35px;
     background: linear-gradient(120deg, #eee4ff, #c9f6f1);
     margin-bottom: 3px;
-    box-shadow: 0px 2px rgb(126, 126, 215);
+    box-shadow: 0 2px 10px #288dc7;
     text-align: center;
 }
 
@@ -371,6 +371,7 @@ progress {
 
 footer {
     background: rgb(133, 190, 201);
+    box-shadow: 0 2px 10px #4584a8;
     color: #302344;
     text-align: center;
     padding: 18px;
