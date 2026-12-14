@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TeacherReady</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="images/teacher.jpeg" rel="icon">
+        <div>
+            <h2>TeacherReady</h2>
+            <p>Empowering Teachers, Shaping Futures</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button onclick="darkMode()">🌙 Dark Mode</button>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+    <div class="home-text">
+        <h4>YOUR TEACHING JOURNEY STARTS HERE</h4>
+        <h1>Shape Your Future.</h1>
+        <h2>Become a Great Teacher.</h2>
+        <p>
+            Explore teaching career opportunities,
+            improve your teaching skills and prepare
+            for your future with TeacherReady.
+        </p>
+
+        <a href="#dashboard" class="main-btn">
+            Explore Dashboard →
+        </a>
+    </div>
+
+    <div class="home-image">
+        <img src="images/TeacherReady.jpeg " alt="Teacher Education">
+    </div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+
+<section class="dashboard" id="dashboard">
+    <h1>Our Platforms</h1>
+    <p>Select a platform to explore its features.</p>
+
+    <div class="platforms" id="services">
+        <button onclick="showDashboard('teacher')">
+            🎓 TeacherReady
+        </button>
+
+        <button onclick="showDashboard('class')">
+            📚 ClassCraft
+        </button>
+
+        <button onclick="showDashboard('edu')">
+            📊 EduTrack
+        </button>
+    </div>
+
+
+    <!-- TEACHER READY -->
+
+    <div class="details" id="teacher">
+        <h2>Teacher Career Eligibility Dashboard</h2>
+        <p>Understand your qualifications and career path.</p>
+
+        <div class="info-boxes">
+
+            <div class="info-box">
+                <span>👤</span>
+                <h3>Personal Profile</h3>
+                <p>Understand your academic and career details.</p>
+                <a href="https://ncte.gov.in/page/minimum-qualifications-of-teachers"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>📖</span>
+                <h3>Educational Qualifications</h3>
+                <p>Learn about teacher qualification requirements.</p>
+                <a href="https://web.ncte.gov.in/page/minimum-qualifications-of-teachers"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>✅</span>
+                <h3>Eligibility Checklist</h3>
+                <p>Check important teacher eligibility requirements.</p>
+                <a href="https://ctet.nic.in/eligibility-criteria/"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>📈</span>
+                <h3>Career Progress</h3>
+                <p>Prepare for teacher eligibility examinations.</p>
+                <a href="https://ctet.nic.in/"
+                   target="_blank">Explore →</a>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CLASSCRAFT -->
+
+    <div class="details" id="class">
+
+        <h2>ClassCraft – Teaching Skills Dashboard</h2>
+        <p>Improve your teaching and classroom management skills.</p>
+
+        <div class="info-boxes">
+            <div class="info-box">
+                <span>🎤</span>
+                <h3>Communication Skills</h3>
+                <p>Improve classroom communication and presentation.</p>
+                <a href="https://diksha.gov.in/"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>🏫</span>
+                <h3>Classroom Management</h3>
+                <p>Learn effective classroom management techniques.</p>
+                <a href="https://diksha.gov.in/exploreasteacher/index.html"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>📝</span>
+                <h3>Lesson Planning</h3>
+                <p>Explore teaching resources and lesson materials.</p>
+                <a href="https://diksha.gov.in/"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>💡</span>
+                <h3>Teaching Methods</h3>
+                <p>Explore teacher training courses and activities.</p>
+                <a href="https://diksha.gov.in/exploreasteacher/index.html"
+                   target="_blank">Explore →</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- EDUTRACK -->
+
+    <div class="details" id="edu">
+
+        <h2>EduTrack – Recruitment Tracker</h2>
+        <p>Track teaching job opportunities and recruitment preparation.</p>
+        <div class="info-boxes">
+            <div class="info-box">
+                <span>🔍</span>
+                <h3>Job Opportunities</h3>
+                <p>Explore available job opportunities.</p>
+                <a href="https://www.ncs.gov.in/"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>📄</span>
+                <h3>Application Status</h3>
+                <p>Visit the career portal to manage applications.</p>
+                <a href="https://www.ncs.gov.in/home-profile"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>📅</span>
+                <h3>Exam Schedule</h3>
+                <p>Check official examination announcements.</p>
+                <a href="https://ctet.nic.in/"
+                   target="_blank">Explore →</a>
+            </div>
+
+            <div class="info-box">
+                <span>🏆</span>
+                <h3>Selection Progress</h3>
+                <p>Follow official career and examination updates.</p>
+                <a href="https://www.ncs.gov.in/"
+                   target="_blank">Explore →</a>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ELIGIBILITY CHECKLIST -->
+
+    <div class="content-box" id="eligibility">
+
+        <h2>Eligibility Checklist</h2>
+
+        <label><input type="checkbox" class="check"> Educational Qualification</label>
+        <label><input type="checkbox" class="check"> Teaching Qualification</label>
+        <label><input type="checkbox" class="check"> Required Certificates</label>
+        <label><input type="checkbox" class="check"> Eligibility Examination</label>
+
+        <h3 id="checkProgress">0% Completed</h3>
+
+    </div>
+
+
+    <!-- CAREER PROGRESS -->
+
+    <div class="content-box" id="progress">
+
+        <h2>Career Preparation Progress</h2>
+        <p>Complete your preparation activities.</p>
+        <progress id="careerProgress" value="0" max="100"></progress>
+
+        <h3 id="careerText">0% Completed</h3>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h1>About TeacherReady</h1>
+
+    <p>
+        TeacherReady is an educational platform createdto make teaching easier and more effective.
+        It provides career eligibility information, teaching skills and recruitment trackin in one place.
+        <p>
+        TeacherReady is a smart educational platform designed to help aspiring teachers prepare for their teaching careers. 
+        The main idea of this project is to make the teaching career journey simple, organized, and easy to understand.
+        Our website provides three main dashboards: TeacherReady, ClassCraft, and EduTrack. 
+        <i>TeacherReady</i> helps users understand career eligibility and educational qualifications.<i>ClassCraft</i> focuses on improving teaching skills, lesson planning, and classroom management.<i> EduTrack</i> helps users organize their exam preparation and track their recruitment progress.
+        </p>
+    </p>
+    <p>
+            This platform brings career guidance, teaching skill development, and recruitment preparation together in one place. It helps users understand their goals, plan their preparation, and track their progress.
+        The main aim of TeacherReady is to support future teachers and make their journey towards a teaching career easier and more effective.
+    </p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p class="contact-text">
+        I would love to connect with you!
+        Feel free to contact me for any opportunities or discussions.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+            <h3>📩Email</h3>
+            <p>n230494@rguktn.ac.in</p>
+            <a href="mailto:n230494@rguktn.ac.in">Send Email</a>
+        </div>
+
+        <div class="contact-box">
+            <h3>🐱GitHub</h3>
+            <p>Explore my coding journey.</p>
+            <a href="https://github.com/n230494-rgb"
+               target="_blank">Visit GitHub</a>
+        </div>
+
+        <div class="contact-box">
+            <h3>🌐Netlify</h3>
+            <p>View my netlify website.</p>
+            <a href="https://app.netlify.com/teams/n230494-rgb/projects"
+               target="_blank">Visit Live website</a>
+        </div>
+
+    </div>
+</section>
+
+
+<footer>
+    <p>
+        &copy; <span id="year"></span>
+        Parvathi. All Rights Reserved.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
